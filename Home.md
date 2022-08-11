@@ -21,9 +21,13 @@ _The entire project is now bootstraped._
 
 We will be needing a one page as it is a one page application.
 
-<Guess/> component
+`<Guess/>` component
 > guess(string)
+
 > isGuessed(bool)
+
 > word(string)
-<Qwerty/> component
-<WinLoss/> component 
+
+`<Qwerty/>` component
+
+`<WinLoss/>` component 
