@@ -5,7 +5,7 @@ Welcome to the Wordle wiki!
 `npm install -g create-next-app`
 > This helps to bootstrap **nextjs **application.
 
-`create-next-app --example-with-tailwindcss`
+`create-next-app --example with-tailwindcss`
 > This gives us **nextjs**, **react **and **tailwindcss **configured and set up.
 
 **Bootstrap**
@@ -20,3 +20,10 @@ _The entire project is now bootstraped._
 > This is to open the editor for the project.
 
 We will be needing a one page as it is a one page application.
+
+<Guess/> component
+> guess(string)
+> isGuessed(bool)
+> word(string)
+<Qwerty/> component
+<WinLoss/> component 
